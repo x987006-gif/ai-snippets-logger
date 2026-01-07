@@ -1,4 +1,4 @@
-# AI Knowledge Logger (v3.6.0)
+# SparkSift (v3.6.0)
 
 [![Project Status](https://img.shields.io/badge/Status-Stable-success.svg)](#)
 [![Deployment](https://img.shields.io/badge/Platform-Google_Apps_Script-blue.svg)](#)
@@ -6,6 +6,8 @@
 
 ## System Overview
 A robust **"Capture-to-Newsletter"** pipeline engineered for high-frequency mobile text clipping. This system mitigates information overload by transitioning raw data into a structured weekly digest. It uses Google Docs as a persistence layer and Gemini 1.5 Flash for intelligent synthesis.
+
+We often encounter "sparks" of inspiration throughout the day—a quote, an article, a sudden thought. SparkSift catches these flashes before they fade. Every weekend, the system sifts through your collection, helping you remmember and reflect on what truly matters. 
 
 ---
 
